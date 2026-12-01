@@ -1,4 +1,2 @@
-# Figma 索引
-[半年日程本](https://www.figma.com/design/z6ukt0UR1J3N0WvQm9mWNa/)
-[年度战略本前身](https://www.figma.com/design/lQF1EPEFywpcmZwqbwG2Yd/)
-历史链接，未实时核实权限与版本。
+# Figma 分类导航
+具体URL、用途、核实日期及版本限制统一维护在项目 [脑内天气 RESOURCES](../02-projects/braincast/RESOURCES.md)。2026-12-01 两个设计文件顶层页面读取成功；未核验全部设计。其他项目无已核实Figma入口。

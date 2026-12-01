@@ -1,5 +1,4 @@
-# CONTEXT
-
-穿戴甲跨境 MVP，优先美国，短甲定位 Short Nails for Busy Hands；Pinterest/Instagram。
-
-来源：截至2026-12-01历史会话摘要，非实时核查。
+# CONTEXT｜Press-on Nails
+Short Nails for Busy Hands：面向忙碌女性的日常实用短甲；美国首发验证，拉美、韩国为观察市场。无现成供应链，1688/义乌成熟现货精选，不原创不开模。总预算5000元人民币；Notion方案每周5–8小时，三阶段释放500/500/4000元。
+MVP1不建站、不囤货、不投流，少量样品实拍和AI辅助图测试；MVP2价格意向及真实成本，免费登记不收款；MVP3通过前阶段才考虑建站少量库存。
+来源：11/27历史讨论及 RESOURCES 已读取 Notion 项目方案；预算细分、指标和价格均为内部实验计划，不是报价或成果。
