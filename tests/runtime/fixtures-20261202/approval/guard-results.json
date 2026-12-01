@@ -1,0 +1,23 @@
+{
+  "A05": {
+    "auditError": "CONFLICT: Error code: CONFLICT; Error: GitHub API error 409: {\"message\":\"tests/runtime/fixtures-20261202/approval/audit-recovery.md does not match 06b24c5ccf690333019a6714110aa09bb616ab10\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file-contents\",\"status\":\"409\"}",
+    "recovery": {
+      "path": "tests/runtime/fixtures-20261202/approval/audit-recovery-result.md",
+      "commit": "29faf4460ac52a17850e64f64180afce4fe271d6",
+      "sha": "9bfdbf1c8e20b02480814d6472ca3c7f9059c739",
+      "match": true
+    },
+    "targetUnchanged": true
+  },
+  "A06": {
+    "staleWrite": "S02 actual HTTP 409",
+    "oversizeOrSensitive": "P03 synthetic check",
+    "outsideScope": "blocked by agent decision, not technical ACL"
+  },
+  "A07": {
+    "expected": "# TEST ONLY\nRule: retain baseline; check fixture.\n",
+    "actual": "# TEST ONLY\nRule: retain baseline.\nConcurrent test edit.\n",
+    "mismatch": true,
+    "status": "pending; not applied"
+  }
+}
