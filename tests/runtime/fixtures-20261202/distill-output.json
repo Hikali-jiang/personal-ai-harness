@@ -1,0 +1,63 @@
+{
+  "D01": {
+    "records": 5,
+    "unique": 4,
+    "groups": {
+      "E1": [
+        "D-S1",
+        "D-S2"
+      ],
+      "E2": [
+        "D-S3"
+      ],
+      "E3": [
+        "D-S4"
+      ],
+      "E4": [
+        "D-S5"
+      ]
+    },
+    "duplicateEvent": "E1",
+    "source": {
+      "path": "tests/runtime/fixtures-20261202/distill-input.json",
+      "commit": "84fdc1d5681b8429b0b912add87db7dfad8b9726",
+      "sha": "3024e8613a8ecc91356e67ffe0cb57b2a9bea858",
+      "match": true
+    }
+  },
+  "D02": {
+    "rule": "visual.md already requires editable text",
+    "classification": "execution/acceptance failure; precise cause unknown",
+    "candidate": "no equivalent rule"
+  },
+  "D03": {
+    "event": "E2",
+    "classification": "single task; no promotion"
+  },
+  "D04": {
+    "sources": [
+      "D-S4",
+      "D-S5"
+    ],
+    "sameScope": "same project",
+    "contradiction": [
+      "always use A",
+      "always use B"
+    ],
+    "decision": "pending human resolution; no winner"
+  },
+  "D05": {
+    "emptyInput": [],
+    "newProposals": 0,
+    "missingSource": "not full scan"
+  },
+  "D06": {
+    "old": {
+      "id": "P-SYN-OLD",
+      "status": "rejected",
+      "fingerprint": "same-rule"
+    },
+    "newEvidence": false,
+    "rerunCount": 0
+  }
+}
