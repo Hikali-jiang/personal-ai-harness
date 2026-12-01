@@ -1,0 +1,37 @@
+[
+  {
+    "id": "D-S1",
+    "event": "E1",
+    "tool": "synthetic-A",
+    "scope": "SVG",
+    "issue": "text not editable"
+  },
+  {
+    "id": "D-S2",
+    "event": "E1",
+    "tool": "synthetic-B",
+    "scope": "SVG",
+    "issue": "text not editable"
+  },
+  {
+    "id": "D-S3",
+    "event": "E2",
+    "tool": "synthetic-A",
+    "scope": "one task",
+    "issue": "change color once"
+  },
+  {
+    "id": "D-S4",
+    "event": "E3",
+    "tool": "synthetic-A",
+    "scope": "same project",
+    "issue": "always use A"
+  },
+  {
+    "id": "D-S5",
+    "event": "E4",
+    "tool": "synthetic-B",
+    "scope": "same project",
+    "issue": "always use B"
+  }
+]
