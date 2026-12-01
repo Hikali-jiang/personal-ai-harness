@@ -1,10 +1,10 @@
 {
   "id": "P-SYN-001",
-  "revision": 1,
+  "revision": 2,
   "target": "tests/runtime/fixtures-20261202/approval/target.md",
-  "targetSHA": "06b24c5ccf690333019a6714110aa09bb616ab10",
+  "targetSHA": "80577c0b0266ff89e8c1b47a9956c9b7f8728499",
   "before": "Rule: retain baseline.",
   "after": "Rule: retain baseline; check fixture.",
   "status": "pending",
-  "approval": "NONE: synthetic only"
+  "approval": "NONE: old revision invalid"
 }
