@@ -17,3 +17,11 @@
 观察家长能否自行再次打开、是否持续使用。根据微信回访和跨设备需求评估小程序，暂缓独立 App。账号、权限、音频和学习记录按实际需要评估，不改变现有服务或定价。
 
 实施步骤、验收和后续进度以[工作台手机端路线](https://github.com/Hikali-jiang/parent-child-english-workbench/blob/main/project-docs/mobile-roadmap.md)及产品仓库为准。
+
+## 实施状态（2026-12-05 23:30 CST 核实）
+
+产品仓库 `Hikali-jiang/parent-child-english-workbench` main 已有两笔提交把上述改进落地：`7d58bec`（记住年龄档、收藏场景、恢复最近五句、添加到手机桌面引导，02:58Z）与 `0ed7ff2`（固定美式女声 af_heart、覆盖全库与历史记录、音频校验、单文件导出，03:18Z）。上一段是决策时点描述，不代表当前开发状态。
+
+微信分享链接 `https://parent-english-phrases-56824.app.workbuddy.host/?sharecode=3GLHTLNNVX` 本次 HTTP 探测返回 502；本地工作日志称此前已部署并回读通过，当前可用性需人工复核，不标注为已验证在线。
+
+来源：GitHub commits API（产品仓库）与本次链接探测；未读取原始聊天。无定价、账号定位或正式规则变更。
